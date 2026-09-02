@@ -1,8 +1,8 @@
 import allure
 import pytest
 
-from main_page import MainPage
-from locators import QuestionsList, AnswersList
+from pages.main_page import MainPage
+from locators.home_page_locators import QuestionsList, AnswersList
 
 
 BASE_URL = "https://qa-scooter.praktikum-services.ru"

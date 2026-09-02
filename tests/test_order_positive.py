@@ -2,11 +2,11 @@ import allure
 
 from selenium.webdriver.support.ui import WebDriverWait
 
-from main_page import MainPage
-from order_form_page import OrderFormPage
-from about_rent_page import AboutRentPage
-from confirm_order_page import ConfirmOrderPage
-from success_order_page import SuccessOrderPage
+from pages.main_page import MainPage
+from pages.order_page import OrderFormPage
+from pages.order_page import AboutRentPage
+from pages.order_page import ConfirmOrderPage
+from pages.order_page import SuccessOrderPage
 from date_helpers import get_future_date
 
 
