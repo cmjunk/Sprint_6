@@ -31,6 +31,18 @@ class MainPage(BasePage):
     def click_yandex_logo(self):
         self.click(MainPageLocators.yandex_logo)
 
+    @allure.step("Проверка перехода на страницу Дзена")
+    def is_zen_page_opened(self, timeout: int = 10) -> bool:
+        """Дожидается, пока URL текущей вкладки не станет указывать на Дзен."""
+        try:
+            self.wait_until(
+                lambda d: "zen" in d.current_url or "dzen" in d.current_url,
+                timeout,
+            )
+            return True
+        except Exception:
+            return False
+
     @allure.step("Клик по вопросу в FAQ")
     def click_question(self, question_locator):
         """question_locator берётся из locators.QuestionsList в тесте."""
